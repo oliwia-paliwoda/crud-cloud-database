@@ -1,11 +1,12 @@
 import "./Table.scss";
 import React, {useState, useEffect} from "react";
-import TableElement from "./TableElement";
+import 'dotenv/config'
+
 
 
 function Table({tableName, onReturn}){
 
-    const API_URL = "https://crud-cloud-app-backend.azurewebsites.net";
+    const API_URL = process.env.REACT_APP_API_URL;
 
 
     const [data, setData] = useState([]);

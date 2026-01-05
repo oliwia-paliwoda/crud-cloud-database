@@ -1,10 +1,11 @@
 import { useState } from "react";
 import "./DatabaseConnectionView.scss";
+import 'dotenv/config'
+
 
  function DatabaseSelector( {setConnectionSuccess}) {
 
-     //const API_URL = process.env.REACT_APP_API_URL;
-     const API_URL = "https://crud-cloud-app-backend.azurewebsites.net";
+     const API_URL = process.env.REACT_APP_API_URL;
      console.error(API_URL);
 
 

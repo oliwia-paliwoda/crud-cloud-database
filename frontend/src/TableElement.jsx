@@ -1,5 +1,6 @@
 import "./TableElement.scss"
 
+
 function TableElement({ tableName, onClick, isFocused }) {
     return (
         <div

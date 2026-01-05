@@ -3,9 +3,12 @@ import TableElement from "./TableElement";
 import Table from "./Table";
 import CreateTable from "./CreateTable";
 import React, {useState, useEffect} from "react";
+import 'dotenv/config'
+
+
 function AllTables(){
 
-    const API_URL = "https://crud-cloud-app-backend.azurewebsites.net";
+    const API_URL = process.env.REACT_APP_API_URL;
 
     const [tables, setTables] = useState([]);
 

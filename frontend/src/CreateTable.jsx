@@ -1,9 +1,11 @@
 import "./CreateTable.scss"
-import React, {useState, useEffect} from "react";
+import React, {useState} from "react";
+import 'dotenv/config'
+
 
 function CreateTable( {onCancel} ){
 
-    const API_URL = "https://crud-cloud-app-backend.azurewebsites.net";
+    const API_URL = process.env.REACT_APP_API_URL;
 
     const [tableName, setTableName] = useState("");
     const [columns, setColumns] = useState([]);

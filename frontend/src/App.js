@@ -1,10 +1,10 @@
-import logo from './logo.svg';
 import './App.css';
 import './AllTables.jsx';
 import AllTables from "./AllTables";
-import {BrowserRouter} from "react-router-dom";
 import DatabaseSelector from "./databaseConnectionView";
 import {useState} from "react";
+import 'dotenv/config'
+
 
 function App() {
     const [connectionSuccess, setConnectionSuccess] = useState(false);
